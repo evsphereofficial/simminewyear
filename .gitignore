@@ -7,6 +7,6 @@ dist/
 next-env.d.ts
 
 # Keep raw private chat export, raw unpolished images, and reference repo local
-HerMessages/
-Assets/
-ash/
+/HerMessages/
+/Assets/
+/ash/
